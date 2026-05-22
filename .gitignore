@@ -212,3 +212,7 @@ __marimo__/
 
 # MacOS
 .DS_Store
+
+# GigaVibeMiptCode local config (contains secrets)
+final_project/config.yaml
+config.yaml
